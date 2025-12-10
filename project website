@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Autonomous Vehicles – Research Project</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f7f7f7; }
+    header { background: #003366; color: white; padding: 30px; text-align: center; }
+    nav { background: #004d80; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    nav a:hover { color: #ffdd57; }
+    .section { background: white; margin: 30px auto; padding: 25px; width: 85%; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    h2 { color: #003366; }
+    .media-box { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 20px; }
+    .media-box img, .media-box iframe { flex: 1 1 45%; max-width: 100%; border-radius: 8px; }
+    .explanation { flex: 1 1 45%; }
+    ul { line-height: 1.6; }
+    .question { margin-top: 15px; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Autonomous Vehicles Research Project</h1>
+    <p>Exploring AI, Safety, Environment & Future of Self-Driving Cars</p>
+  </header>
+
+  <nav>
+    <a href="#research">Research Questions</a>
+    <a href="#answers">Answers & Insights</a>
+    <a href="#photos">Photos</a>
+    <a href="#videos">Videos</a>
+    <a href="#group">Group Members & Resources</a>
+  </nav>
+
+  <!-- Research Questions -->
+  <div class="section" id="research">
+    <h2>Research Questions</h2>
+    <ul>
+      <li><strong>RQ1:</strong> How does artificial intelligence enable decision-making and navigation in autonomous vehicles?</li>
+      <li><strong>RQ2:</strong> What are the main safety and cybersecurity challenges in autonomous vehicle systems, and how are they being addressed?</li>
+      <li><strong>RQ3:</strong> How have key milestones—such as the DARPA Grand Challenge and advances in AI—shaped the development of autonomous vehicles?</li>
+      <li><strong>RQ4:</strong> How can sensor fusion and real-time data processing be optimized to improve the accuracy and reliability of autonomous vehicle perception systems?</li>
+      <li><strong>RQ5:</strong> What environmental and energy efficiency benefits could result from large-scale adoption of autonomous vehicles?</li>
+    </ul>
+  </div>
+
+  <!-- Answers & Insights -->
+  <div class="section" id="answers">
+    <h2>Summary of Findings</h2>
+
+    <div class="question">RQ1: AI in Decision-Making & Navigation</div>
+    <p>Modern autonomous vehicles rely heavily on artificial intelligence (AI) — particularly machine learning, computer vision, and path-planning algorithms — to interpret sensor data (cameras, lidar, radar, GPS) and make driving decisions in real time. For example, AI-based perception systems can detect and classify objects (cars, pedestrians, obstacles), predict their motion, and plan safe trajectories.  [oai_citation:0‡Neliti](https://media.neliti.com/media/publications/603587-ai-in-autonomous-vehicles-state-of-the-a-3de6e8aa.pdf?utm_source=chatgpt.com)</p>
+    <p>These AI modules effectively replace (or assist) human drivers by reacting faster, maintaining safe distances, and obeying road rules — enabling autonomous navigation, adaptive cruise control, lane keeping, collision avoidance, and more.  [oai_citation:1‡IRJMetS](https://www.irjmets.com/upload_newfiles/irjmets71000019874/paper_file/irjmets71000019874.pdf?utm_source=chatgpt.com)</p>
+
+    <div class="question">RQ2: Safety & Cybersecurity Challenges</div>
+    <p>One of the main safety challenges is ensuring that the perception and decision-making remain reliable under complex, unpredictable, or adverse conditions (e.g. bad weather, unusual obstacles, ambiguous traffic situations).  [oai_citation:2‡arXiv](https://arxiv.org/abs/2112.08936?utm_source=chatgpt.com)</p>
+    <p>Cybersecurity is also a major concern: AV systems depend on multiple sensors, external communications (e.g. V2X), and data pipelines. If sensors or data links are attacked or spoofed, the system's decisions could be compromised, leading to accidents or misuse.  [oai_citation:3‡arXiv](https://arxiv.org/html/2405.17435v2?utm_source=chatgpt.com)</p>
+    <p>Researchers are addressing these challenges by designing redundant sensor systems (sensor fusion), secure communication channels, real-time verification, fail-safe architectures, and explainable AI (XAI) approaches to make decisions more transparent and auditable.  [oai_citation:4‡MDPI](https://www.mdpi.com/1424-8220/25/3/856?utm_source=chatgpt.com)</p>
+
+    <div class="question">RQ3: Milestones & Evolution (DARPA & AI Advances)</div>
+    <p>The Stanford Racing Team’s vehicle Stanley won the 2005 DARPA Grand Challenge — a pivotal milestone that demonstrated the feasibility of real-world autonomous navigation using AI and sensor-based perception.  [oai_citation:5‡Wikipedia](https://en.wikipedia.org/wiki/Stanley_%28vehicle%29?utm_source=chatgpt.com)</p>
+    <p>Since then, advances in computing power, sensor technologies (lidar, radar, cameras), machine learning algorithms, and real-time data processing have dramatically improved AV capabilities. Combined with improved infrastructure and regulatory interest, these advances have shaped the growth of self-driving research and deployment efforts worldwide.  [oai_citation:6‡Neliti](https://media.neliti.com/media/publications/603587-ai-in-autonomous-vehicles-state-of-the-a-3de6e8aa.pdf?utm_source=chatgpt.com)</p>
+
+    <div class="question">RQ4: Sensor Fusion & Real-Time Data Processing</div>
+    <p>To reliably perceive their environment, AVs use multi-sensor fusion: combining data from lidar, radar, cameras, GPS/INS, etc., to build a robust, redundant, and accurate model of the surroundings. This reduces errors that any single sensor might produce (e.g. poor visibility, occlusion, adverse weather).  [oai_citation:7‡MDPI](https://www.mdpi.com/1424-8220/25/3/856?utm_source=chatgpt.com)</p>
+    <p>Optimizing this fusion and real-time data processing involves efficient algorithms, high-performance computing, sensor redundancy, and — increasingly — explainable AI (XAI) so that decisions can be audited and verified for safety and trust.  [oai_citation:8‡MDPI](https://www.mdpi.com/1424-8220/25/3/856?utm_source=chatgpt.com)</p>
+
+    <div class="question">RQ5: Environmental & Energy Efficiency Benefits</div>
+    <p>Widespread adoption of autonomous vehicles (especially if electric and used via shared mobility) could lead to multiple environmental and energy-efficiency benefits:</p>
+    <ul>
+      <li>Reduced CO₂ and pollutant emissions, thanks to optimized driving behavior, smoother traffic flow, less stop-and-go, and fewer idle vehicles.  [oai_citation:9‡ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2352550925001903?utm_source=chatgpt.com)</li>
+      <li>Decreased number of private cars needed: shared autonomous fleets (robotaxis, on-demand ride services) could cut down total vehicles, reduce parking space and land use.  [oai_citation:10‡NREL Docs](https://docs.nrel.gov/docs/fy25osti/92605.pdf?utm_source=chatgpt.com)</li>
+      <li>Improved traffic efficiency and reduced congestion, leading to lower fuel / energy consumption per trip.  [oai_citation:11‡ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2352550925001903?utm_source=chatgpt.com)</li>
+    </ul>
+    <p>However — potential drawbacks remain. If AVs encourage more travel (because they’re easier / more comfortable), or if fleets are not shared efficiently, then emissions and total energy usage might not decrease as hoped. The net environmental benefit depends strongly on adoption patterns, energy sources (electric vs. fuel), and urban planning.  [oai_citation:12‡urbanismnext.org](https://www.urbanismnext.org/resources/the-environmental-impact-of-autonomous-vehicles-depends-on-adoption-patterns?utm_source=chatgpt.com)</p>
+  </div>
+
+  <!-- Photos -->
+  <div class="section" id="photos">
+    <h2>Photos</h2>
+    <p>Below are sample photos representing various aspects of autonomous vehicle technology — replace with your own photos as needed.</p>
+
+    <!-- Photo 1 -->
+    <div class="media-box">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Waymo_one_2018.jpg/512px-Waymo_one_2018.jpg" alt="Waymo autonomous vehicle">
+      <div class="explanation">
+        <h3>Waymo Self-Driving Vehicle</h3>
+        <p><strong>Relates to:</strong> RQ1, RQ4, RQ3</p>
+        <p>This image shows an operational autonomous vehicle from Waymo. It illustrates real-world use of AI + sensor fusion for decision-making and navigation, demonstrating how modern AVs integrate cameras, lidar, radar and compute to drive without human input.</p>
+      </div>
+    </div>
+
+    <br><hr><br>
+
+    <!-- Photo 2 -->
+    <div class="media-box">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Lidar_Sensor_Top_View.jpg/512px-Lidar_Sensor_Top_View.jpg" alt="Lidar sensor on vehicle">
+      <div class="explanation">
+        <h3>Lidar Sensor on Autonomous Vehicle</h3>
+        <p><strong>Relates to:</strong> RQ4, RQ2</p>
+        <p>The lidar sensor unit mounted on top of a car shows one of the main technologies used in sensor fusion. Lidar builds a 3D map of the environment, helping the vehicle detect obstacles and navigate safely. This demonstrates how sensor fusion and real-time data processing boost perception accuracy. Also highlights a component whose security and reliability are critical, pointing to cybersecurity/sensor-reliability concerns in RQ2.</p>
+      </div>
+    </div>
+
+    <br><hr><br>
+
+    <!-- Photo 3 -->
+    <div class="media-box">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Stanley_DARPA_Grand_Challenge_Winner_2005.jpg/512px-Stanley_DARPA_Grand_Challenge_Winner_2005.jpg" alt="Stanley DARPA Grand Challenge">
+      <div class="explanation">
+        <h3>Stanley – 2005 DARPA Grand Challenge Winner</h3>
+        <p><strong>Relates to:</strong> RQ3</p>
+        <p>This photo of Stanley — the winning vehicle of the 2005 DARPA Grand Challenge — represents a historical milestone that proved autonomous navigation was possible under real-world conditions using AI, sensors and computing, shaping the subsequent development of self-driving research.</p>
+      </div>
+    </div>
+
+    <br><hr><br>
+
+    <!-- Photo 4 -->
+    <div class="media-box">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Electric_autonomous_vehicle_on_city_street.jpg/512px-Electric_autonomous_vehicle_on_city_street.jpg" alt="Autonomous EV city traffic">
+      <div class="explanation">
+        <h3>Electric Autonomous Vehicle in Urban Traffic</h3>
+        <p><strong>Relates to:</strong> RQ5, RQ1, RQ4</p>
+        <p>This image of an electric autonomous vehicle driving in city traffic highlights the potential environmental benefits (reduced emissions, energy efficiency) when AVs are electric and used in shared or efficient fleets. It also underscores the need for robust AI navigation and sensor fusion in real urban settings.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Videos -->
+  <div class="section" id="videos">
+    <h2>Videos</h2>
+    <p>Below are sample YouTube videos illustrating autonomous vehicle concepts — replace with actual videos you pick.</p>
+
+    <!-- Video 1 -->
+    <div class="media-box">
+      <iframe src="https://www.youtube.com/embed/Lpi8hTjS5Vc" allowfullscreen></iframe>
+      <div class="explanation">
+        <h3>How Self-Driving Cars See the Road (Sensor Fusion & AI)</h3>
+        <p><strong>Relates to:</strong> RQ1, RQ4, RQ2</p>
+        <p>This video explains how sensors (lidar, cameras, radar) and AI combine to give self-driving cars their “vision,” allowing decision-making and safe navigation. It demonstrates real-time perception and environment understanding, directly connecting to how AI enables AVs.</p>
+      </div>
+    </div>
+
+    <br><hr><br>
+
+    <!-- Video 2 -->
+    <div class="media-box">
+      <iframe src="https://www.youtube.com/embed/1FYaw68QM0k" allowfullscreen></iframe>
+      <div class="explanation">
+        <h3>The Future of Mobility: Autonomous & Electric Vehicles</h3>
+        <p><strong>Relates to:</strong> RQ5, RQ3</p>
+        <p>This video discusses how autonomous+electric vehicles may transform urban mobility, reduce emissions, and alter traffic/transport patterns — giving insight into the environmental and societal benefits of AV adoption at scale.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Group Members & Resources -->
+  <div class="section" id="group">
+    <h2>Group Members & Project Resources</h2>
+    <h3>Group Members</h3>
+    <ul>
+      <li><strong>Member 1:</strong> Name — <a href="#">Your Link</a></li>
+      <li><strong>Member 2:</strong> Name — <a href="#">Your Link</a></li>
+      <li><strong>Member 3:</strong> Name — <a href="#">Your Link</a></li>
+      <!-- Add more as needed -->
+    </ul>
+
+    <h3>Important References / Articles</h3>
+    <ul>
+      <li><a href="https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2025.1451923/full">Frontiers Neurorobotics Article (2025)</a></li>
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8003231/">PMC Article (PMC8003231)</a></li>
+      <li><a href="https://www.sciencedirect.com/science/article/pii/S0048969722017089">ScienceDirect Article (S0048969722017089)</a></li>
+      <li><a href="https://publikationen.bibliothek.kit.edu/1000011954/893552">KIT Publication</a></li>
+      <!-- Add more resources if needed -->
+    </ul>
+  </div>
+
+</body>
+</html>
